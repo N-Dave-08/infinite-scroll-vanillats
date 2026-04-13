@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>High-Perf Masonry Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Modern Gallery</h1>
+    </header>
+
+    <main id="app">
+      <section id="gallery-grid" class="grid-container"></section>
+
+      <div id="sentinel" style="height: 10px"></div>
+
+      <div id="loader" class="hidden">Loading more awesome photos...</div>
+    </main>
+
+    <div id="image-modal" class="modal hidden" role="dialog" aria-modal="true">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-content">
+        <img id="modal-img" src="" alt="" />
+        <p id="modal-caption"></p>
+      </div>
+      <button class="nav-btn prev" aria-label="Previous image">&#10094;</button>
+      <button class="nav-btn next" aria-label="Next image">&#10095;</button>
+    </div>
+
+    <script type="module" src="./dist/app.js"></script>
+  </body>
+</html>
